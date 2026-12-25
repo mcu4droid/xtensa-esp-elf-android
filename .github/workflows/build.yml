@@ -1,0 +1,19 @@
+name: Build
+on:
+  workflow_dispatch:
+    inputs:
+      ct_ng_ref:
+        description: "crosstool-NG tag (leave empty for default)"
+        type: string
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    uses: mcu4droid/build-scripts/.github/workflows/build.yml@main
+    with:
+      target: xtensa-esp-elf
+      ct_ng_ref: ${{ inputs.ct_ng_ref }}
