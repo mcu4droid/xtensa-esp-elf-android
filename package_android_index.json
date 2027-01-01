@@ -16,19 +16,6 @@
           "systems": [
             {
               "host": "aarch64-linux-android",
-              "url": "https://github.com/mcu4droid/xtensa-esp-elf-android/releases/download/v16.2.0_20261109-achieve/xtensa-esp-elf-16.2.0_20261109-aarch64-linux-android.tar.xz",
-              "archiveFileName": "xtensa-esp-elf-16.2.0_20261109-aarch64-linux-android.tar.xz",
-              "checksum": "SHA-256:c25c80e0aa441cac7e8dfdce2b859c4c8456dd281b98808c0c5cb38361940d82",
-              "size": "217047852"
-            }
-          ]
-        },
-        {
-          "name": "xtensa-esp-elf",
-          "version": "16.2.0_20261109",
-          "systems": [
-            {
-              "host": "aarch64-linux-android",
               "url": "https://github.com/mcu4droid/xtensa-esp-elf-android/releases/download/v16.2.0_20261109/xtensa-esp-elf-16.2.0_20261109-aarch64-linux-android.tar.xz",
               "archiveFileName": "xtensa-esp-elf-16.2.0_20261109-aarch64-linux-android.tar.xz",
               "checksum": "SHA-256:54ffeefc0c706e595fea54470181b6839d45397da66072c2a15a3dc5d00d769c",
